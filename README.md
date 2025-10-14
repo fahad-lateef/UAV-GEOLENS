@@ -95,9 +95,9 @@ This study was supported by ANR/Institut Carnot ARTS under the TECTONIC project.
 We would like to thank [CIAD](http://www.ciad-lab.fr/)-[UTBM](https://www.utbm.fr/) for their support and resources:
 
 <p align="center">
-  <img src="images/ciad.png" alt="Org 1" width="100"/>
+  <img src="images/ciad.png" alt="Org 1" width="200"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/utbm.png" alt="Org 2" width="100"/>
+  <img src="images/utbm.png" alt="Org 2" width="200"/>
 </p>
 
 ****
