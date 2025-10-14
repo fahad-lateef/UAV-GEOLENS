@@ -5,10 +5,6 @@ Conceptual overview of UAV-GEOLENS
 
 <img src="images/1.png" alt="Description" width="1000" height="700">
 
-Offline training and online inference pipelines of UAV-GEOLENS
-
-<img src="images/2.png" alt="Description" width="1000" height="700">
-
 ****
 
 ## Code: 
