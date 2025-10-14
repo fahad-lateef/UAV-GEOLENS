@@ -45,7 +45,7 @@ Once released, you’ll be able to:
 
 **Train a model**
 ```bash 
-python train.py --config configs/your_config.yaml
+python train.py --config configs/geolens_config.yaml
 ```
 
 **Evaluate**
