@@ -46,9 +46,3 @@ Please feel free to start an issue if you have questions about UAV-GEOLENS.
 ## Acknowledgements
 
 This study was supported by ANR/Institut Carnot ARTS under the TECTONIC project. The authors thank [CIAD](http://www.ciad-lab.fr/)-[UTBM](https://www.utbm.fr/) for their logistical and administrative assistance.
-
-## Inspiration
-This work offers a scalable solution to the challenges of UAV-based semantic segmentation, reducing the need for manual annotations and enhancing dataset diversity and applicability. We hope that this will benefit the community and researchers working in the field.
-
-**Attribution Requirement:**
-Any work, research paper, or publication that utilizes the UAV-GEOLENS must properly cite and reference it. For academic publications, please refer to our official paper.
